@@ -1311,7 +1311,7 @@ end)()
             diamond(76,58,10,color(176,44,60),9)
             line(76,58,76,70,1.4,color(255,224,150),9)
             rect(73,57,6,4,color(255,224,150),9)
-            text("ZAKPUBGSKIN",18,104,112,16,9,burgundy,7,true,true)
+            text("PREMIUMLUA",18,104,112,16,9,burgundy,7,true,true)
             for i=1,3 do
                 local y=138+(i-1)*22
                 rect(26,y,5,5,i==1 and color(232,178,74) or color(96,58,16),6)
@@ -1324,7 +1324,7 @@ end)()
             rect(149,13,W-162,2,color(220,158,46),6)
             if welcome then
                 text("SESSION VERIFIED",166,28,190,18,10,forest,7,true,false)
-                text("ZAKPUBGSKIN PREMIUM",W-180,28,154,18,10,burgundy,7,true,true)
+                text("PREMIUMLUA PREMIUM",W-180,28,154,18,10,burgundy,7,true,true)
                 d.Title=text("ACCESS GRANTED",166,48,W-192,34,24,white,7,true,false)
                 line(166,84,W-26,84,1,color(220,158,46),7)
                 diamond(W-34,84,7,color(176,44,60),7)
@@ -1338,7 +1338,7 @@ end)()
             else
                 -- Vault console: everything lives in the right-hand bay.
                 text("PREMIUM ACCESS PORTAL",166,28,210,18,10,forest,7,true,false)
-                text("ZAKPUBGSKIN",W-150,28,124,20,10,platinum,7,true,true)
+                text("PREMIUMLUA",W-150,28,124,20,10,platinum,7,true,true)
                 d.Title=text("VERIFY YOUR LICENSE",166,48,W-192,30,21,white,7,true,false)
                 line(166,82,W-26,82,1,color(220,158,46),7)
                 diamond(W-34,82,7,color(176,44,60),7)
@@ -2132,7 +2132,7 @@ do
             GetFunc=function() return featureState().Settings.MagicBodyLevel end,
             SetFunc=function(c,v) featureState().SetMagicBodyLevel(value(c,v));return true end},
     }
-    local page={Key="HackMenu",Text="ZAKPUBGSKIN™ MENU",UIKey="Setting_Page_Privacy",Category={
+    local page={Key="HackMenu",Text="PREMIUMLUA™ MENU",UIKey="Setting_Page_Privacy",Category={
         {Key="Lunar_AimBot",Text="VIP AIMBOT",Stack=Aim},
         {Key="Lunar_ESP_V1",Text="ESP V1",Stack=V1},
         {Key="Lunar_ESP_V2",Text="ESP V2",Stack=V2},
